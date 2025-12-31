@@ -1,0 +1,1 @@
+An AI Career Counselor is an intelligent system that guides individuals in choosing suitable career paths based on their skills, interests, education, etc. It uses data analysis and machine learning to provide personalized career recommendations, learning guidance for informed career decisions.
